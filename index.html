@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Daily Tech — Your Morning Digest</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ FASE 1: página normal ░░ -->
+  <nav class="navbar" id="navbar">
+    <span class="logo">TheDailyTech</span>
+    <ul>
+      <li>Home</li>
+      <li>Articles</li>
+      <li>About</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+
+  <main class="page" id="page">
+
+    <article class="post">
+      <p class="category">TECHNOLOGY · 4 MIN READ</p>
+      <h1 class="post-title" id="post-title">The Future of the Internet Is Already Here</h1>
+      <p class="byline">By <strong>admin</strong> · May 21, 2026</p>
+
+      <p class="body-text" id="p1">
+        Every morning, millions of people wake up and reach for their phones before they even open their eyes.
+        The internet has become so embedded in daily life that most of us no longer notice it — like the air we breathe.
+      </p>
+      <p class="body-text" id="p2">
+        But something is changing beneath the surface. New technologies are reshaping how we communicate,
+        how we think, and how we experience reality. Some of these changes are exciting.
+        Others are things nobody is talking about yet.
+      </p>
+      <p class="body-text" id="p3">
+        In this article, we explore what's really happening behind the screens — and why you should care.
+      </p>
+
+      <button class="read-btn" id="read-btn">Continue Reading →</button>
+    </article>
+
+  </main>
+
+  <!-- ░░ FASE 5: reveal ░░ -->
+  <div class="reveal-screen" id="reveal-screen">
+    <canvas id="reveal-canvas"></canvas>
+    <div class="reveal-content" id="reveal-content">
+      <p class="reveal-tag">// SYSTEM OVERRIDE</p>
+      <h2 class="reveal-title" id="reveal-title"></h2>
+      <div class="reveal-data" id="reveal-data"></div>
+      <p class="reveal-footer" id="reveal-footer"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
